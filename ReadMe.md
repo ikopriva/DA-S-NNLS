@@ -1,6 +1,6 @@
 Matlab code and datasets are associated with the paper: I. Kopriva, I. Jerić, M. Popović Hadžija, and Lidija Brkljačić, "Maximum A-Priori Data Adaptive Sparse Nonnegative Least Squares for Untargeted Metabolic Profiling of 1H Nuclear Magnetic Resonance Spectra of Human Urine," arXiv 2612.25780. http://arxiv.org/abs/2612.25780
 
-** Main script:** 
+**Main script:** 
 DA_S_NNLS_untargeted_metabolic profiling_1HNMR_spectra_of_urine.m
 ** Calling functions:**
 
