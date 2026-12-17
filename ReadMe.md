@@ -2,8 +2,8 @@ Matlab code and datasets are associated with the paper: I. Kopriva, I. Jerić, M
 
 **Main script:** 
 DA_S_NNLS_untargeted_metabolic profiling_1HNMR_spectra_of_urine.m
-** Calling functions:**
 
+**Calling functions:**
 Fast_proximal_gradient_data_adapted_NNLS.m 
 % see Algorithm 2 in Supporting Information
  params_DANNLS_scenarios.m 
